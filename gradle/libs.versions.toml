@@ -53,5 +53,5 @@ kotlinJvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 ktor = { id = "io.ktor.plugin", version.ref = "ktor" }
 kotlin-spring = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
-springframework-boot = { id = "org.springframework.boot", version.ref = "springframework-boot" }
+springframework-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
 source = { id = "io.github.free-appstore.kmp-module-sync.source", version.ref = "kmpModuleSync" }
