@@ -5,10 +5,10 @@ rootProject.name = "harmony-app"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
-    includeBuild("../gradle-plugin")
-
     repositories {
         maven("https://maven.eazytec-cloud.com/nexus/repository/maven-public/")
+        mavenCentral()
+        gradlePluginPortal()
     }
 }
 
@@ -19,7 +19,9 @@ plugins {
 dependencyResolutionManagement {
     repositories {
         maven("https://maven.eazytec-cloud.com/nexus/repository/maven-public/")
+        mavenCentral()
     }
 }
 
 include(":shared-bridge")
+include(":core-bridge")

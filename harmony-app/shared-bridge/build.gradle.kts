@@ -1,14 +1,14 @@
 import org.jetbrains.kotlin.gradle.plugin.mpp.NativeBuildType
 
 plugins {
-    alias(libs.plugins.kotlin.multiplatform)
-    alias(libs.plugins.compose.multiplatform)
-    alias(libs.plugins.compose.compiler)
-    alias(libs.plugins.ohos.target)
+    alias(libs.plugins.kotlinMultiplatform)
+    alias(libs.plugins.composeMultiplatform)
+    alias(libs.plugins.composeCompiler)
+    alias(libs.plugins.ohosTarget)
 }
 
 kotlin {
-    listOf({{OHOS_TARGETS}}).forEach { ohosTarget ->
+    listOf({ { OHOS_TARGETS } }).forEach { ohosTarget ->
         ohosTarget.binaries.sharedLib {
             baseName = "kn"
             when (buildType) {
@@ -28,7 +28,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            implementation(project(":core"))
+            implementation(project(":bridge-core"))
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)
