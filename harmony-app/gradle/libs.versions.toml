@@ -1,0 +1,22 @@
+[versions]
+kotlin = "2.4.21-0.1.0"
+compose-multiplatform = "1.12.0-0.1.0"
+androidx-lifecycle = "2.11.0-0.1.0"
+kotlinx-coroutines = "1.11.0-0.1.0"
+material3 = "1.12.0-0.1.0"
+kmp-module-sync = "1.0.0-alpha01"
+
+[libraries]
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "composeMultiplatform" }
+compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "composeMultiplatform" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "material3" }
+compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "composeMultiplatform" }
+compose-components-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "composeMultiplatform" }
+compose-multiplatform-export = { group = "org.jetbrains.compose.export", name = "export", version.ref = "compose-multiplatform" }
+kotlin-test = { group = "org.jetbrains.kotlin", name = "kotlin-test", version.ref = "kotlin" }
+
+[plugins]
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose-multiplatform" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+ohos-target = { id = "io.github.free-appstore.kmp-module-sync.ohos-target", version.ref = "kmp-module-sync" }
