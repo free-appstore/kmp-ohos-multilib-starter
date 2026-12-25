@@ -10,7 +10,7 @@ plugins {
 kotlin {
     iosArm64()
     iosSimulatorArm64()
-    jvm()
+    jvm("desktop")
     js {
         browser()
     }

@@ -19,7 +19,7 @@ kotlin {
             isStatic = true
         }
     }
-    jvm()
+    jvm("desktop")
     js {
         browser()
         binaries.executable()
