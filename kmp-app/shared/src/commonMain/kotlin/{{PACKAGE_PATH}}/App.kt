@@ -1,6 +1,4 @@
-package
-
-{ { PACKAGE_NAME } }
+package {{PACKAGE_NAME}}
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
