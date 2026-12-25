@@ -8,7 +8,10 @@ plugins {
 }
 
 kotlin {
-    listOf({{OHOS_TARGETS}}).forEach { ohosTarget ->
+    listOf(
+        ohosArm64(),
+        ohosX64()
+    ).forEach { ohosTarget ->
         ohosTarget.binaries.sharedLib {
             baseName = "kn"
             when (buildType) {
