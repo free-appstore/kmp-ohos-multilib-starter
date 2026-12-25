@@ -16,7 +16,7 @@ compose-multiplatform-export = { group = "org.jetbrains.compose.export", name = 
 kotlin-test = { group = "org.jetbrains.kotlin", name = "kotlin-test", version.ref = "kotlin" }
 
 [plugins]
-omposeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
+composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
 composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 ohosTarget = { id = "io.github.free-appstore.kmp-module-sync.ohos-target", version.ref = "kmpModuleSync" }
