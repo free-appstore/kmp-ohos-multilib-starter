@@ -8,7 +8,10 @@ plugins {
 }
 
 kotlin {
-    listOf({{OHOS_TARGETS}}).forEach { ohosTarget ->
+    listOf(
+        ohosArm64(),
+        ohosX64()
+    ).forEach { ohosTarget ->
         ohosTarget.binaries.sharedLib {
             baseName = "kn"
             when (buildType) {
@@ -28,7 +31,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            implementation(project(":bridge-core"))
+            implementation(project(":core-bridge"))
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)
