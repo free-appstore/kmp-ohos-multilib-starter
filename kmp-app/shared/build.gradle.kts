@@ -77,6 +77,12 @@ kotlin {
     }
 }
 
+compose.resources {
+    publicResClass = true
+    packageOfResClass = "{{PACKAGE_NAME}}.resources"
+    generateResClass = always
+}
+
 dependencies {
     androidRuntimeClasspath(libs.compose.uiTooling)
 }

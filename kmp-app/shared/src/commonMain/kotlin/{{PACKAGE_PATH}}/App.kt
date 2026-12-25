@@ -1,4 +1,6 @@
-package {{PACKAGE_NAME}}
+package
+
+{ { PACKAGE_NAME } }
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
@@ -13,17 +15,14 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import org.jetbrains.compose.resources.painterResource
 
-import ohos_kmp_sample.app.shared.generated.resources.Res
-import ohos_kmp_sample.app.shared.generated.resources.compose_multiplatform
+import {{PACKAGE_NAME}}.resources.Res
+import {{PACKAGE_NAME}}.resources.compose_multiplatform
 
 @Composable
-@Preview
 fun App() {
     MaterialTheme {
-        var showContent by remember { mutableStateOf(false) }
         Column(
             modifier = Modifier
                 .background(MaterialTheme.colorScheme.primaryContainer)
@@ -31,7 +30,10 @@ fun App() {
                 .fillMaxSize(),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Button(onClick = { showContent = !showContent }) {
+            var showContent by remember { mutableStateOf(false) }
+            Button(
+                onClick = { showContent = !showContent }
+            ) {
                 Text("点击我！")
             }
             AnimatedVisibility(showContent) {
