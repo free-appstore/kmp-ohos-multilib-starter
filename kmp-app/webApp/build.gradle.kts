@@ -27,3 +27,9 @@ kotlin {
         }
     }
 }
+
+compose.resources {
+    publicResClass = true
+    packageOfResClass = "{{PACKAGE_NAME}}.app.resources"
+    generateResClass = always
+}

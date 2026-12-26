@@ -5,7 +5,7 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
-group = "{{PACKAGE_NAME}}"
+group = "{{PACKAGE_NAME}}.app"
 version = "1.0.0"
 
 java {

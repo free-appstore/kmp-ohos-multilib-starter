@@ -47,6 +47,13 @@ kotlin {
     }
 }
 
+compose.resources {
+    publicResClass = true
+    packageOfResClass = "{{PACKAGE_NAME}}.shared.resources"
+    nameOfResClass = "SharedRes"
+    generateResClass = always
+}
+
 moduleSyncOhosTarget {
     sourceProjectPath = "../../kmp-app/shared"
 }

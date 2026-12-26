@@ -21,7 +21,7 @@ compose.desktop {
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "{{PACKAGE_NAME}}"
+            packageName = "{{PACKAGE_NAME}}.app"
             packageVersion = "1.0.0"
         }
     }

@@ -3,5 +3,5 @@ ktor:
     port: 8080
   application:
     modules:
-      - {{PACKAGE_NAME}}.SerializationKt.configureSerialization
-      - {{PACKAGE_NAME}}.RoutingKt.configureRouting
+      - {{PACKAGE_NAME}}.app.SerializationKt.configureSerialization
+      - {{PACKAGE_NAME}}.app.RoutingKt.configureRouting
