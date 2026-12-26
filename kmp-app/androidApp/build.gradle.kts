@@ -20,7 +20,7 @@ dependencies {
 }
 
 android {
-    namespace = "{{PACKAGE_NAME}}.app"
+    namespace = "{{PROJECT_ID}}.app"
     compileSdk {
         version = release(libs.versions.android.compileSdk.get().toInt()) {
             minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
@@ -28,7 +28,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "{{PACKAGE_NAME}}.app"
+        applicationId = "{{PROJECT_ID}}.app"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1

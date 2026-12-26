@@ -1,0 +1,7 @@
+package {{PROJECT_ID}}.shared
+
+class WasmPlatform : Platform {
+    override val name: String = "Web"
+}
+
+actual fun getPlatform(): Platform = WasmPlatform()

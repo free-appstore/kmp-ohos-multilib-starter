@@ -17,11 +17,11 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "{{PACKAGE_NAME}}.MainKt"
+        mainClass = "{{PROJECT_ID}}.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "{{PACKAGE_NAME}}.app"
+            packageName = "{{PROJECT_ID}}.app"
             packageVersion = "1.0.0"
         }
     }

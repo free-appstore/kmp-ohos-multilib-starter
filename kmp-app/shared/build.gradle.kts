@@ -30,7 +30,7 @@ kotlin {
         binaries.executable()
     }
     android {
-        namespace = "{{PACKAGE_NAME}}.shared"
+        namespace = "{{PROJECT_ID}}.shared"
         compileSdk {
             version = release(libs.versions.android.compileSdk.get().toInt()) {
                 minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
@@ -79,7 +79,7 @@ kotlin {
 
 compose.resources {
     publicResClass = true
-    packageOfResClass = "{{PACKAGE_NAME}}.shared.resources"
+    packageOfResClass = "{{PROJECT_ID}}.shared.resources"
     nameOfResClass = "SharedRes"
     generateResClass = always
 }

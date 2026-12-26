@@ -4,11 +4,11 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
-group = "{{PACKAGE_NAME}}.app"
+group = "{{PROJECT_ID}}.app"
 version = "1.0.0"
 
 application {
-    mainClass = "{{PACKAGE_NAME}}.app.ApplicationKt"
+    mainClass = "{{PROJECT_ID}}.app.ApplicationKt"
 }
 
 dependencies {

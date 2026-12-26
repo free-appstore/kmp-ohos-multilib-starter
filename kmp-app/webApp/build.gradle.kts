@@ -30,6 +30,6 @@ kotlin {
 
 compose.resources {
     publicResClass = true
-    packageOfResClass = "{{PACKAGE_NAME}}.app.resources"
+    packageOfResClass = "{{PROJECT_ID}}.app.resources"
     generateResClass = always
 }

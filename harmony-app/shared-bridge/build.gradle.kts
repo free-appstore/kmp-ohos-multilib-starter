@@ -49,7 +49,7 @@ kotlin {
 
 compose.resources {
     publicResClass = true
-    packageOfResClass = "{{PACKAGE_NAME}}.shared.resources"
+    packageOfResClass = "{{PROJECT_ID}}.shared.resources"
     nameOfResClass = "SharedRes"
     generateResClass = always
 }
