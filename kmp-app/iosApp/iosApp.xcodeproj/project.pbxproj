@@ -7,29 +7,29 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		8135C0F980710F85A3E41840 /* {{PROJECT_NAME}}.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = {{PROJECT_NAME}}.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1653ADC7C21A9E4BEDE172B7 /* {{PROJECT_NAME}}.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = {{PROJECT_NAME}}.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		9BD62B28D640E3AD9381673B /* Exceptions for "iosApp" folder in "iosApp" target */ = {
+		502F14B3C12952571643D3C5 /* Exceptions for "iosApp" folder in "iosApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = F1E73AD185F1A329E46107DD /* iosApp */;
+			target = 6D49F1D07383A378194F2A94 /* iosApp */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		8776EA11B4DA522601B6BFA0 /* iosApp */ = {
+		58D83C8AAAE28AC11C8F6B42 /* iosApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				9BD62B28D640E3AD9381673B /* Exceptions for "iosApp" folder in "iosApp" target */,
+				502F14B3C12952571643D3C5 /* Exceptions for "iosApp" folder in "iosApp" target */,
 			);
 			path = iosApp;
 			sourceTree = "<group>";
 		};
-		38B9C51E99E40093496F557C /* Configuration */ = {
+		2052B67EA0DB760FCD5BE860 /* Configuration */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Configuration;
 			sourceTree = "<group>";
@@ -37,7 +37,7 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		38B4FDF3EC905EC28AF6E0B0 /* Frameworks */ = {
+		AF4C6DA917DF7D8A63EEAC70 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -47,19 +47,19 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		66B4F06EB66FAC7581ED6340 = {
+		6C5A94C77F2F1F4471E39A29 = {
 			isa = PBXGroup;
 			children = (
-				38B9C51E99E40093496F557C /* Configuration */,
-				8776EA11B4DA522601B6BFA0 /* iosApp */,
-				F922226B9A818B66F2B9F229 /* Products */,
+				2052B67EA0DB760FCD5BE860 /* Configuration */,
+				58D83C8AAAE28AC11C8F6B42 /* iosApp */,
+				90FFE512B6AC5297F8B1754D /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		F922226B9A818B66F2B9F229 /* Products */ = {
+		90FFE512B6AC5297F8B1754D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8135C0F980710F85A3E41840 /* {{PROJECT_NAME}}.app */,
+				1653ADC7C21A9E4BEDE172B7 /* {{PROJECT_NAME}}.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -67,65 +67,65 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		F1E73AD185F1A329E46107DD /* iosApp */ = {
+		6D49F1D07383A378194F2A94 /* iosApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F73A450DCADD5AA3195F0455 /* Build configuration list for PBXNativeTarget "iosApp" */;
+			buildConfigurationList = 5FD9596A45ED5B658676A00B /* Build configuration list for PBXNativeTarget "iosApp" */;
 			buildPhases = (
-				19E2CB9133846F25FF6E9D41 /* Compile Kotlin Framework */,
-				B3BF2071A1E2C371A6460DBF /* Sources */,
-				38B4FDF3EC905EC28AF6E0B0 /* Frameworks */,
-				A9EF873B9FBFEF1ACD3AA842 /* Resources */,
+				06183B5AD98C342094E99D48 /* Compile Kotlin Framework */,
+				8239A7D9FD8D63BC729ABBA7 /* Sources */,
+				AF4C6DA917DF7D8A63EEAC70 /* Frameworks */,
+				919C4444B5001BFEC7429591 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				8776EA11B4DA522601B6BFA0 /* iosApp */,
+				58D83C8AAAE28AC11C8F6B42 /* iosApp */,
 			);
 			name = iosApp;
 			packageProductDependencies = (
 			);
 			productName = iosApp;
-			productReference = 8135C0F980710F85A3E41840 /* {{PROJECT_NAME}}.app */;
+			productReference = 1653ADC7C21A9E4BEDE172B7 /* {{PROJECT_NAME}}.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A9695F48C124175A99656F94 /* Project object */ = {
+		AC75259AF1A7898DFE8AC4A1 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1620;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
-					F1E73AD185F1A329E46107DD = {
+					6D49F1D07383A378194F2A94 = {
 						CreatedOnToolsVersion = 16.2;
 					};
 				};
 			};
-			buildConfigurationList = 8F1FF42F67ED2700460F4BB1 /* Build configuration list for PBXProject "iosApp" */;
+			buildConfigurationList = 68904D9D0E3DF11ED4748173 /* Build configuration list for PBXProject "iosApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 66B4F06EB66FAC7581ED6340;
+			mainGroup = 6C5A94C77F2F1F4471E39A29;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = F922226B9A818B66F2B9F229 /* Products */;
+			productRefGroup = 90FFE512B6AC5297F8B1754D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				F1E73AD185F1A329E46107DD /* iosApp */,
+				6D49F1D07383A378194F2A94 /* iosApp */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A9EF873B9FBFEF1ACD3AA842 /* Resources */ = {
+		919C4444B5001BFEC7429591 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +135,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		19E2CB9133846F25FF6E9D41 /* Compile Kotlin Framework */ = {
+		06183B5AD98C342094E99D48 /* Compile Kotlin Framework */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -152,12 +152,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "if [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n  echo \"Skipping Gradle build task invocation due to OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED environment variable set to \\\"YES\\\"\"\n  exit 0\nfi\ncd \"$SRCROOT/../..\"\n./gradlew :kmp-app:shared:embedAndSignAppleFrameworkForXcode\n";
+			shellScript = "if [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n  echo \"Skipping Gradle build task invocation due to OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED environment variable set to \\\"YES\\\"\"\n  exit 0\nfi\ncd \"$SRCROOT/..\"\n./gradlew :shared:embedAndSignAppleFrameworkForXcode\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		B3BF2071A1E2C371A6460DBF /* Sources */ = {
+		8239A7D9FD8D63BC729ABBA7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -167,9 +167,9 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		9E1ECAC205795C87F5BB267D /* Debug */ = {
+		86245785095362B0CACFC171 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReferenceAnchor = 38B9C51E99E40093496F557C /* Configuration */;
+			baseConfigurationReferenceAnchor = 2052B67EA0DB760FCD5BE860 /* Configuration */;
 			baseConfigurationReferenceRelativePath = Config.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -232,9 +232,9 @@
 			};
 			name = Debug;
 		};
-		FAB28BE675245476BC2F9136 /* Release */ = {
+		22E22B60CC8E5506D2893037 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReferenceAnchor = 38B9C51E99E40093496F557C /* Configuration */;
+			baseConfigurationReferenceAnchor = 2052B67EA0DB760FCD5BE860 /* Configuration */;
 			baseConfigurationReferenceRelativePath = Config.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -290,7 +290,7 @@
 			};
 			name = Release;
 		};
-		E944408F0EC9A835230FF8EA /* Debug */ = {
+		504C0A9D3A0B9E27CF263055 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ARCHS = arm64;
@@ -318,7 +318,7 @@
 			};
 			name = Debug;
 		};
-		D7FF14AB616D803F609C0002 /* Release */ = {
+		ECCEA9F9830D69A13EA2FDF5 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ARCHS = arm64;
@@ -349,25 +349,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8F1FF42F67ED2700460F4BB1 /* Build configuration list for PBXProject "iosApp" */ = {
+		68904D9D0E3DF11ED4748173 /* Build configuration list for PBXProject "iosApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9E1ECAC205795C87F5BB267D /* Debug */,
-				FAB28BE675245476BC2F9136 /* Release */,
+				86245785095362B0CACFC171 /* Debug */,
+				22E22B60CC8E5506D2893037 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F73A450DCADD5AA3195F0455 /* Build configuration list for PBXNativeTarget "iosApp" */ = {
+		5FD9596A45ED5B658676A00B /* Build configuration list for PBXNativeTarget "iosApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E944408F0EC9A835230FF8EA /* Debug */,
-				D7FF14AB616D803F609C0002 /* Release */,
+				504C0A9D3A0B9E27CF263055 /* Debug */,
+				ECCEA9F9830D69A13EA2FDF5 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = A9695F48C124175A99656F94 /* Project object */;
+	rootObject = AC75259AF1A7898DFE8AC4A1 /* Project object */;
 }
