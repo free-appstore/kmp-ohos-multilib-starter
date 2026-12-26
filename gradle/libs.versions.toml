@@ -1,9 +1,9 @@
 [versions]
 agp = "{{AGP_VERSION}}"
-android-compileSdk = "37"
-android-compileSdkMinor = "0"
-android-minSdk = "26"
-android-targetSdk = "37"
+android-compileSdk = "{{ANDROID_COMPILE_SDK}}"
+android-compileSdkMinor = "{{ANDROID_COMPILE_SDK_MINOR}}"
+android-minSdk = "{{ANDROID_MIN_SDK}}"
+android-targetSdk = "{{ANDROID_COMPILE_SDK}}"
 androidx-activity = "1.13.1"
 androidx-testRunner = "1.7.0"
 composeMultiplatform = "1.12.0"
