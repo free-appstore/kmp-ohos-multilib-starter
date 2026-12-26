@@ -4,12 +4,13 @@ android-compileSdk = "37"
 android-compileSdkMinor = "0"
 android-minSdk = "26"
 android-targetSdk = "37"
-androidx-activity = "1.13.0"
+androidx-activity = "1.13.1"
+androidx-testRunner = "1.7.0"
 composeMultiplatform = "1.12.0"
 kotlin = "2.4.21"
 kotlin-wrappers = "2026.12.2"
 kotlinx-coroutines = "1.11.0"
-ktor = "3.6.1"
+ktor = "3.6.3"
 spring-boot = "4.2.1"
 junit-platform-launcher = "6.1.3"
 logback = "1.6.10"
@@ -29,6 +30,7 @@ compose-uiToolingPreview = { group = "org.jetbrains.compose.ui", name = "ui-tool
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidx-activity" }
 compose-uiTooling = { group = "org.jetbrains.compose.ui", name = "ui-tooling", version.ref = "composeMultiplatform" }
 kotlin-test = { group = "org.jetbrains.kotlin", name = "kotlin-test", version.ref = "kotlin" }
+androidx-testRunner = { group = "androidx.test", name = "runner", version.ref = "androidx-testRunner" }
 kotlinx-coroutinesSwing = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-swing", version.ref = "kotlinx-coroutines" }
 logback = { group = "ch.qos.logback", name = "logback-classic", version.ref = "logback" }
 ktor-serverCore = { group = "io.ktor", name = "ktor-server-core-jvm", version.ref = "ktor" }
