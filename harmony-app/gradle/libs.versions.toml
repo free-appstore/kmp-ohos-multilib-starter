@@ -4,7 +4,7 @@ composeMultiplatform = "1.12.0-0.1.0"
 androidx-lifecycle = "2.11.0-0.1.0"
 kotlinx-coroutines = "1.11.0-0.1.0"
 material3 = "1.12.0-0.1.0"
-kmpModuleSync = "1.0.0-alpha01"
+kmpModuleSync = "1.0.0-alpha02"
 
 [libraries]
 compose-runtime = { group = "org.jetbrains.compose.runtime", name = "runtime", version.ref = "composeMultiplatform" }

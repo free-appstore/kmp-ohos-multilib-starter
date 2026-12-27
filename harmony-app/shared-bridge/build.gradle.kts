@@ -56,4 +56,6 @@ compose.resources {
 
 moduleSyncOhosTarget {
     sourceProjectPath = "../../kmp-app/shared"
+    harmonyAppProjectPath = "../harmonyApp"
+    packageName = "{{PROJECT_ID}}.shared"
 }

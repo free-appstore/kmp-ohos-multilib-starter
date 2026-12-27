@@ -1,64 +1,50 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Web, Desktop (JVM), Server.
+# {{PROJECT_NAME}}
 
-* [/app/iosApp](kmp-app/iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose
-  Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+这是一个由 Kotlin Multiplatform for OHOS 模版生成器生成的项目
 
-* [/app/shared](kmp-app/shared/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-    - [commonMain](kmp-app/shared/src/commonMain/kotlin) is for code that’s common for all targets.
-    - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-      For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-      the [iosMain](kmp-app/shared/src/iosMain/kotlin) folder would be the right place for such calls.
-      Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](kmp-app/shared/src/jvmMain/kotlin)
-      folder is the appropriate location.
+## 模块介绍
 
-* [/core](./core/src) is for the code that will be shared between all targets in the project.
-  The most important subfolder is [commonMain](./core/src/commonMain/kotlin). If preferred, you
-  can add code to the platform-specific folders here too.
+| 模块名称                  | 介绍                                    | kmp-module-sync 插件                                  |
+|---------------------------|-----------------------------------------|-------------------------------------------------------|
+| kmp-app/androidApp        | Android 项目                            | 不需要                                                |
+| kmp-app/iosApp            | iOS 项目  (Xcode)                       | 不需要                                                |
+| kmp-app/desktopApp        | 桌面端项目                              | 不需要                                                |
+| kmp-app/webApp            | Web 端项目 (wasmJs/js)                  | 不需要                                                |
+| kmp-app/shared            | kmp 多平台模块                          | `io.github.free-appstore.kmp-module-sync.source`      |
+| harmony-app/harmonyApp    | 鸿蒙项目 (DevEco Studio)                | 不需要                                                |
+| harmony-app/shared-bridge | kmp ohos 桥接层 (仅需 build.gradle.kts) | `io.github.free-appstore.kmp-module-sync.ohos-target` | 
+| harmony-app/core-bridge   | kmp core 桥接层 (仅需 build.gradle.kts) | `io.github.free-appstore.kmp-module-sync.ohos-target` |
+| server/ktor-app           | Ktor 服务端项目                         | 不需要                                                |
+| server/spring-boot-app    | Spring Boot 服务端项目                  | 不需要                                                |
+| core                      | kmp (包括 ohos) + 服务端                | `io.github.free-appstore.kmp-module-sync.source`      |
 
-* [/server](./server/src/main/kotlin) is for the Ktor server application.
+## IDEA 插件介绍
 
-### Running the apps
+### 工具窗口
 
-Use the run configurations provided by the run widget in your IDE's toolbar. You can also use these commands and
-options:
+1. 将 source 和 ohos-target 关联
+2. 右键模块可进行：`同步公共源集至目标`、`发布 Debug/Release 至 harmonyApp` 等功能
+3. 设置中可以开启或关闭依赖项按组分类
+4. 依赖版本在 source 和 ohos-target 之间对比，右键可快速定位至 source 或 ohos-target 的依赖版本
+5. 选中层级可快速展开或折叠
 
-- Android app: `./gradlew :kmp-app:androidApp:assembleDebug`
-- Desktop app:
-    - Hot reload: `./gradlew :kmp-app:desktopApp:hotRun --auto`
-    - Standard run: `./gradlew :kmp-app:desktopApp:run`
-- Server: `./gradlew :server:run`
-- Web app:
-    - Wasm target (faster, modern browsers): `./gradlew :kmp-app:webApp:wasmJsBrowserDevelopmentRun`
-    - JS target (slower, supports older browsers): `./gradlew :kmp-app:webApp:jsBrowserDevelopmentRun`
-- iOS app: open the [/kmp-app/iosApp](kmp-app/iosApp) directory in Xcode and run it from there.
-- harmony app: open the [/harmony-app/harmonyApp](harmony-app/harmonyApp) directory in DevEco Studio and run it from
-  there.
-    1. Sync Common To Target: `./gradlew :kmp-app:shared:syncCommonToTarget`
-         - Publish Debug Binaries To HarmonyApp: `./gradlew :harmony-app:shared-bridge:publishDebugBinariesToHarmonyApp`
-         - Publish Release Binaries To HarmonyApp:
-           `./gradlew :harmony-app:shared-bridge:publishReleaseBinariesToHarmonyApp`
+此工具窗口插件可快速在 KMP 官方项目 和 ohos CPF-KMP-CMP 项目中进行同步公共源集，发布至 harmonyApp 等操作
 
-### Running tests
+### 模版生成器
 
-Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
+1. 支持创建包含 ohos 目标的 KMP 项目，简化用户配置一个支持 KMP 全平台的项目（包括 ohos）
+2. 弥补 CPF-KMP-CMP 开源社区未发布 desktop, web 等目标的库, Kotlin 社区未发布 ohos 目标的遗憾，无法在同一个项目中复用
+   Kotlin 和 Compose 代码，并且同时支持全部 KMP 平台（包括 ohos）的遗憾
+3. 支持选择 模板来源、依赖来源、AGP 版本、最小 SDK、编译 SDK、创建 Git 仓库、包含测试 等个性化选项
 
-- Android tests: `./gradlew :kmp-app:shared:testAndroidHostTest`
-- Desktop tests: `./gradlew :kmp-app:shared:jvmTest`
-- Server tests: `./gradlew :server:test`
-- Web tests:
-    - Wasm target: `./gradlew :kmp-app:shared:wasmJsTest`
-    - JS target: `./gradlew :kmp-app:shared:jsTest`
-- iOS tests: `./gradlew :kmp-app:shared:iosSimulatorArm64Test`
+### IDEA 设置 -> 工具 -> KMP Module Sync
 
----
+1. 工具窗口的设置
+2. 模版生成器的设置
 
-Learn more
-about [Kotlin Multiplatform](https://www.jetbrains.com.cn/en-us/help/kotlin-multiplatform-dev/get-started.html),
-[Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/),
-[Kotlin/Wasm](https://kotl.in/wasm/)…
+## 支持作者
 
-We would appreciate your feedback on Compose/Web and Kotlin/Wasm in the public Slack
-channel [#compose-web](https://slack-chats.kotlinlang.org/c/compose-web).
-If you face any issues, please report them on [YouTrack](https://youtrack.jetbrains.com/newIssue?project=CMP).
+前往仓库
+[Github](https://github.com/free-appstore/kmp-module-sync)
+[GitCode](https://gitcode.com/free-appstore/kmp-module-sync)
+点个 Star 呗

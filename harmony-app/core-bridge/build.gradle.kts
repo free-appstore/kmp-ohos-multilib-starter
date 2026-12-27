@@ -44,4 +44,5 @@ kotlin {
 
 moduleSyncOhosTarget {
     sourceProjectPath = "../../core"
+    packageName = "{{PROJECT_ID}}.core"
 }
