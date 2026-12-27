@@ -62,6 +62,5 @@ moduleSyncOhosTarget {
     }
     cinterop {
         enabled = true
-        packageName = "{{PROJECT_ID}}.shared"
     }
 }
