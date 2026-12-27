@@ -56,6 +56,12 @@ compose.resources {
 
 moduleSyncOhosTarget {
     sourceProjectPath = "../../kmp-app/shared"
-    harmonyAppProjectPath = "../harmonyApp"
-    packageName = "{{PROJECT_ID}}.shared"
+    harmonyApp {
+        enabled = true
+        projectPath = "../harmonyApp"
+    }
+    cinterop {
+        enabled = true
+        packageName = "{{PROJECT_ID}}.shared"
+    }
 }
