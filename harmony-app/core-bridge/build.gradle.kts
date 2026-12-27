@@ -19,8 +19,4 @@ kotlin {
 
 moduleSyncOhosTarget {
     sourceProjectPath = "../../core"
-    cinterop {
-        enabled = true
-        packageName = "{{PROJECT_ID}}.core"
-    }
 }
