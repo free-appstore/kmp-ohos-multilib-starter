@@ -8,7 +8,7 @@ group = "{{PROJECT_ID}}.app"
 version = "1.0.0"
 
 application {
-    mainClass = "{{PROJECT_ID}}.app.ApplicationKt"
+    mainClass = "{{PROJECT_ID}}.app.MainKt"
 }
 
 dependencies {

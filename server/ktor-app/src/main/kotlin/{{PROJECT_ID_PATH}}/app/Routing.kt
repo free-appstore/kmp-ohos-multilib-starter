@@ -1,5 +1,6 @@
 package {{PROJECT_ID}}.app
 
+import com.example.kmp.core.sayHello
 import io.ktor.server.application.*
 import io.ktor.server.response.*
 import io.ktor.server.routing.*
