@@ -41,9 +41,11 @@ fun App() {
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
                     Image(painterResource(SharedRes.drawable.compose_multiplatform), null)
-                    Text("Compose: $greeting")
+                    Text("Compose: $greeting ${tag()}")
                 }
             }
         }
     }
 }
+
+expect fun tag(): String

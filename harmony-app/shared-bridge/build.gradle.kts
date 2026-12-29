@@ -61,6 +61,9 @@ moduleSyncOhosTarget {
         projectPath = "../harmonyApp"
     }
     cinterop {
-        enabled = true
+        create("resource") {
+            defFile("src/ohosMain/cinterop/resource.def")
+            includeDirs("src/ohosMain/cinterop/include")
+        }
     }
 }
